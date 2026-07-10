@@ -1,20 +1,21 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 const NavigationBar = () => {
   return (
     <div>
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Student APP</a>
+    <Link class="navbar-brand" to="#">Student APP</Link>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div class="navbar-nav">
-        <a class="nav-link active" aria-current="page" href="/">Add Student</a>
-        <a class="nav-link" href="/search">Search Student</a>
-        <a class="nav-link" href="/delete">Delete Student</a>
-        <a class="nav-link" href="/view">View</a>
+        <Link class="nav-link active" aria-current="page" to="/">Add Student</Link>
+        <Link class="nav-link" to="/search">Search Student</Link>
+        <Link class="nav-link" to="/delete">Delete Student</Link>
+        <Link class="nav-link" to="/view">View</Link>
       </div>
     </div>
   </div>
